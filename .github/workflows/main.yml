@@ -20,7 +20,7 @@ on: # [push]
       KREPO:
         description: 'kernel repo'
         required: true
-        default: 'https://github.com/MrGadget84/white_kernel_xiaomi_blossom-oss'
+        default: 'https://github.com/NovaTeam-Git/nova-kernel-xiaomi-blossom'
       KBRANCH:
         description: 'kernel branch'
         type: choice
@@ -28,6 +28,7 @@ on: # [push]
           - infinity
           - droidspaces
           - recovery
+          - 4.19
         default: infinity
       NOTES:
         description: 'notes to print out'
