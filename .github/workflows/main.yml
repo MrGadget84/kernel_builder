@@ -29,7 +29,7 @@ on: # [push]
           - droidspaces
           - recovery
           - 4.19
-        default: infinity
+        default: 4.19
       NOTES:
         description: 'notes to print out'
         required: false
