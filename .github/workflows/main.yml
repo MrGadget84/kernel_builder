@@ -54,7 +54,7 @@ on: # [push]
           - both
           - baka
           - wsu
-        default: wsu
+        default: baka
       DS:
         description: "Droidspaces"
         type: boolean
